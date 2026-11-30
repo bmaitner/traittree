@@ -2,6 +2,7 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/bmaitner/traittree/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/bmaitner/traittree/actions/workflows/R-CMD-check.yaml)
+[![DOI](https://zenodo.org/badge/github/165731938.svg)](https://doi.org/10.5281/zenodo.24693543)
 <!-- badges: end -->
 
 Re-scale phylogenies from units of time into units of phenotypic change.
