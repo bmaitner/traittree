@@ -1,0 +1,16 @@
+citHeader("To cite traittree in publications, please use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "{traittree}: Scale Phylogenies by Phenotypic Change",
+  author  = person("Brian", "Maitner"),
+  year    = "2026",
+  note    = paste("R package version", meta$Version),
+  url     = "https://github.com/bmaitner/traittree",
+  doi     = "10.5281/zenodo.24693543",
+  textVersion = paste0(
+    "Maitner, B. (2026). traittree: Scale Phylogenies by Phenotypic Change. ",
+    "R package version ", meta$Version, ". ",
+    "https://doi.org/10.5281/zenodo.24693543"
+  )
+)

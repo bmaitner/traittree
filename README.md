@@ -146,6 +146,15 @@ it on only when at least one species has repeat observations of a trait, and
 vignette("traittree", package = "traittree")
 ```
 
+## Citation
+
+```r
+citation("traittree")
+```
+
+> Maitner, B. (2026). traittree: Scale Phylogenies by Phenotypic Change.
+> R package version 0.1.0. https://doi.org/10.5281/zenodo.24693543
+
 ## License
 
 MIT

@@ -216,6 +216,7 @@ now vectorised. Measured on simulated data:
 
 ## Other
 
+* Added `inst/CITATION`, so `citation("traittree")` gives the Zenodo DOI.
 * `geiger` removed from `Imports`; it was unused.
 * Added a test suite.
 * `vignette("traittree")` gains a section on blending, covering the weight, the
