@@ -18,7 +18,7 @@ rasters).
 
 ## Installation
 
-From CRAN:
+From [CRAN](https://CRAN.R-project.org/package=traittree):
 
 ```r
 install.packages("traittree")
