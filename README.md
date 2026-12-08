@@ -2,6 +2,7 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/bmaitner/traittree/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/bmaitner/traittree/actions/workflows/R-CMD-check.yaml)
+[![CRAN status](https://www.r-pkg.org/badges/version/traittree)](https://CRAN.R-project.org/package=traittree)
 [![DOI](https://zenodo.org/badge/github/165731938.svg)](https://doi.org/10.5281/zenodo.24693543)
 <!-- badges: end -->
 
@@ -16,6 +17,14 @@ propagate uncertainty into downstream products (e.g., phylogenetic diversity
 rasters).
 
 ## Installation
+
+From CRAN:
+
+```r
+install.packages("traittree")
+```
+
+The development version, from GitHub:
 
 ```r
 # install.packages("pak")
