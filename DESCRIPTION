@@ -3,9 +3,11 @@ Title: Scale Phylogenies by Phenotypic Change
 Version: 0.1.0.9000
 Authors@R: person("Brian", "Maitner", email = "bmaitner@gmail.com", role = c("aut", "cre"))
 Description: Rescales the branches of a phylogeny from units of time to units
-    of phenotypic change, using ancestral trait reconstruction. Uncertainty in
-    the reconstruction can be carried through to downstream analyses by drawing
-    trees from the joint posterior of the ancestral states. Also blends
+    of phenotypic change, using ancestral trait reconstruction, as described and
+    evaluated in Maitner et al. (2026) <doi:10.64898/2026.12.08.772359>.
+    Uncertainty in the reconstruction can be carried through to downstream
+    analyses by drawing trees from the joint posterior of the ancestral states.
+    Also blends
     phylogenetic and trait distances following Cadotte, Albert and Walker
     (2013) <doi:10.1111/ele.12161>, and maps phylogenetic diversity and its
     standardized index, with exact null moments from Nipperess and Matsen

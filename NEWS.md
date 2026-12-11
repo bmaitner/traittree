@@ -1,6 +1,10 @@
 # traittree (development version)
 
-* Added `inst/CITATION`, so `citation("traittree")` gives the Zenodo DOI.
+* The README, vignette and DESCRIPTION now point to the paper that accompanies
+  the package, Maitner et al. (2026) <doi:10.64898/2026.12.08.772359>, which
+  evaluates the approach on bird and mammal phylogenies.
+* Added `inst/CITATION`, so `citation("traittree")` gives the paper and the
+  package with its Zenodo DOI.
 
 # traittree 0.1.0
 

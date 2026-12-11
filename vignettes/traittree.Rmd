@@ -31,6 +31,19 @@ This package rewrites branch lengths so that they measure phenotypic change
 instead. Ancestral trait values are reconstructed at every node, and each branch
 becomes the distance in trait space between the nodes at its ends.
 
+Why bother? Whether a phylogeny can stand in for traits that were never
+measured has been debated since phylogenetic diversity was proposed as a
+conservation currency, and the debate has mostly treated the phylogeny as its
+topology. Branch lengths are where the amount of difference lives, and time is
+a poor currency for it: distance is not linear in time even when rates are
+constant, and rates differ among traits and among branches. In the paper this
+package accompanies ([Maitner et al. 2026](https://doi.org/10.64898/2026.12.08.772359)), rescaled bird
+and mammal phylogenies describe functional difference better than dated ones
+across the range of rate variation real clades show, better than the measured
+traits themselves where trait coverage is sparse, and they change which species
+conservation would prioritize. Rescaling leaves the topology alone, so the
+units are the whole of the difference. This vignette shows how to do it.
+
 The package ships simulated data for 60 imaginary species: a phylogeny, three
 traits, and occurrences over a 10 by 10 grid.
 

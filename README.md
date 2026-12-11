@@ -16,6 +16,25 @@ each branch length as the amount of trait change along it. Additional functions
 propagate uncertainty into downstream products (e.g., phylogenetic diversity 
 rasters).
 
+## Why rescale
+
+Whether a phylogeny can stand in for unmeasured traits has been argued since
+phylogenetic diversity was first proposed as a conservation currency. That
+debate has treated the phylogeny as its topology and largely ignored branch
+lengths, which are what encode how much difference shared ancestry implies.
+Time is a poor currency for phenotypic difference: distance is not linear in
+time even at a constant rate, and rates vary among traits and branches.
+
+In the paper that accompanies this package ([Maitner et al.
+2026](https://doi.org/10.64898/2026.12.08.772359), bioRxiv) we rescale the branches of bird and mammal
+phylogenies and find that the shortcoming long attributed to phylogeny belongs
+to its branch lengths. Rescaled trees describe functional difference better
+than dated trees throughout the range of rate variation real clades show,
+better than the measured traits themselves wherever trait coverage is sparse,
+and they change which species conservation would prioritize. Rescaling leaves
+the topology untouched, so the difference in performance is due to the units
+alone.
+
 ## Installation
 
 From [CRAN](https://CRAN.R-project.org/package=traittree):
@@ -157,12 +176,19 @@ vignette("traittree", package = "traittree")
 
 ## Citation
 
-```r
-citation("traittree")
-```
+For the approach and its evaluation, cite the paper:
+
+> Maitner, B. S., Pearse, W. D., Roehrdanz, P. R., Román-Palacios, C.,
+> Violle, C. and Enquist, B. J. (2026). Phylogenies capture functional
+> diversity when branch lengths measure phenotypic change. bioRxiv.
+> https://doi.org/10.64898/2026.12.08.772359
+
+For the software, cite the package:
 
 > Maitner, B. (2026). traittree: Scale Phylogenies by Phenotypic Change.
 > R package version 0.1.0. https://doi.org/10.5281/zenodo.24693543
+
+`citation("traittree")` gives both, with BibTeX.
 
 ## License
 

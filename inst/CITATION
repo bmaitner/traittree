@@ -1,4 +1,24 @@
-citHeader("To cite traittree in publications, please use:")
+citHeader("To cite the approach, cite the paper; to cite the software, cite the package:")
+
+bibentry(
+  bibtype = "Article",
+  title   = "Phylogenies capture functional diversity when branch lengths measure phenotypic change",
+  author  = c(person(c("Brian", "S."), "Maitner"),
+              person(c("William", "D."), "Pearse"),
+              person(c("Patrick", "R."), "Roehrdanz"),
+              person("Cristian", "Rom\u00e1n-Palacios"),
+              person("Cyrille", "Violle"),
+              person(c("Brian", "J."), "Enquist")),
+  journal = "bioRxiv",
+  year    = "2026",
+  doi     = "10.64898/2026.12.08.772359",
+  textVersion = paste0(
+    "Maitner, B. S., Pearse, W. D., Roehrdanz, P. R., Rom\u00e1n-Palacios, C., ",
+    "Violle, C. and Enquist, B. J. (2026). Phylogenies capture functional ",
+    "diversity when branch lengths measure phenotypic change. bioRxiv. ",
+    "https://doi.org/10.64898/2026.12.08.772359"
+  )
+)
 
 bibentry(
   bibtype = "Manual",
